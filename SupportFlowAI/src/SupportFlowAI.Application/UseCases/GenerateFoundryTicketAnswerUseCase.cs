@@ -55,8 +55,8 @@ public sealed class GenerateFoundryTicketAnswerUseCase
             new FoundryAiCompletionRequest(
                 Input: input,
                 Instructions: instructions,
-                Temperature: 0.2,
-                MaxOutputTokens: 400
+                Temperature: null,
+                MaxOutputTokens: 500
             ),
             cancellationToken
         );

@@ -9,4 +9,5 @@ public sealed class FoundryAiOptions
     public string Model { get; set; } = string.Empty;
     public double DefaultTemperature { get; set; } = 0.2;
     public int DefaultMaxOutputTokens { get; set; } = 500;
+    public bool SupportsTemperature { get; set; } = false;
 }

@@ -61,7 +61,7 @@ public sealed class FoundryAiService : IFoundryAiService
             Model: _options.Model,
             Input: request.Input,
             Instructions: request.Instructions,
-            Temperature: request.Temperature ?? _options.DefaultTemperature,
+            Temperature: _options.SupportsTemperature ? request.Temperature ?? _options.DefaultTemperature : null,
             MaxOutputTokens: maxOutputTokens,
             Stream: null
         );
@@ -126,7 +126,9 @@ public sealed class FoundryAiService : IFoundryAiService
             .FirstOrDefault();
 
         if (string.IsNullOrWhiteSpace(text))
-            throw new InvalidOperationException("O Foundry AI não retornou um texto válido.");
+            throw new InvalidOperationException(
+                $"O Foundry AI não retornou um texto válido. Status retornado: {response?.Status ?? "sem status"}."
+            );
 
         return text;
     }
@@ -135,7 +137,7 @@ public sealed class FoundryAiService : IFoundryAiService
         [property: JsonPropertyName("model")] string Model,
         [property: JsonPropertyName("input")] string Input,
         [property: JsonPropertyName("instructions")] string? Instructions,
-        [property: JsonPropertyName("temperature")] double Temperature,
+        [property: JsonPropertyName("temperature")] double? Temperature,
         [property: JsonPropertyName("max_output_tokens")] int MaxOutputTokens,
         [property: JsonPropertyName("stream")] bool? Stream
     );

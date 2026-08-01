@@ -9,6 +9,7 @@
       "SupportFlowAI.Api/1.0.0": {
         "dependencies": {
           "Microsoft.AspNetCore.OpenApi": "10.0.7",
+          "ModelContextProtocol.AspNetCore": "2.0.0",
           "SupportFlowAI.Application": "1.0.0",
           "SupportFlowAI.Infrastructure": "1.0.0",
           "Swashbuckle.AspNetCore": "10.1.7"
@@ -393,7 +394,7 @@
       },
       "Microsoft.Extensions.AI/10.5.0": {
         "dependencies": {
-          "Microsoft.Extensions.AI.Abstractions": "10.5.0",
+          "Microsoft.Extensions.AI.Abstractions": "10.8.3",
           "System.Numerics.Tensors": "10.0.6"
         },
         "runtime": {
@@ -403,17 +404,17 @@
           }
         }
       },
-      "Microsoft.Extensions.AI.Abstractions/10.5.0": {
+      "Microsoft.Extensions.AI.Abstractions/10.8.3": {
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.AI.Abstractions.dll": {
-            "assemblyVersion": "10.5.0.0",
-            "fileVersion": "10.500.26.21304"
+            "assemblyVersion": "10.8.0.0",
+            "fileVersion": "10.800.326.37702"
           }
         }
       },
       "Microsoft.Extensions.AI.OpenAI/10.5.0": {
         "dependencies": {
-          "Microsoft.Extensions.AI.Abstractions": "10.5.0",
+          "Microsoft.Extensions.AI.Abstractions": "10.8.3",
           "OpenAI": "2.10.0"
         },
         "runtime": {
@@ -518,7 +519,7 @@
       },
       "Microsoft.Extensions.VectorData.Abstractions/10.1.0": {
         "dependencies": {
-          "Microsoft.Extensions.AI.Abstractions": "10.5.0"
+          "Microsoft.Extensions.AI.Abstractions": "10.8.3"
         },
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.VectorData.Abstractions.dll": {
@@ -766,6 +767,39 @@
           }
         }
       },
+      "ModelContextProtocol/2.0.0": {
+        "dependencies": {
+          "ModelContextProtocol.Core": "2.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/ModelContextProtocol.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.0.0.0"
+          }
+        }
+      },
+      "ModelContextProtocol.AspNetCore/2.0.0": {
+        "dependencies": {
+          "ModelContextProtocol": "2.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/ModelContextProtocol.AspNetCore.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.0.0.0"
+          }
+        }
+      },
+      "ModelContextProtocol.Core/2.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.AI.Abstractions": "10.8.3"
+        },
+        "runtime": {
+          "lib/net10.0/ModelContextProtocol.Core.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.0.0.0"
+          }
+        }
+      },
       "Newtonsoft.Json/13.0.3": {
         "runtime": {
           "lib/net6.0/Newtonsoft.Json.dll": {
@@ -998,12 +1032,12 @@
       "path": "microsoft.extensions.ai/10.5.0",
       "hashPath": "microsoft.extensions.ai.10.5.0.nupkg.sha512"
     },
-    "Microsoft.Extensions.AI.Abstractions/10.5.0": {
+    "Microsoft.Extensions.AI.Abstractions/10.8.3": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-bb2wQ1HGatf5zdBxE28zrN4jaEVmpC+IJYChcqABTfu77YtFcJe/A4ZChjVZ0V1OF+UPYSOY8mUDI/fwEljcIA==",
-      "path": "microsoft.extensions.ai.abstractions/10.5.0",
-      "hashPath": "microsoft.extensions.ai.abstractions.10.5.0.nupkg.sha512"
+      "sha512": "sha512-K0B05oApxmviWalNHPMBBcRC7erKiDATz3ENNR/jqTR9JwIwLRefgDhj2jCRwL1aca99pXUe0qyQC73/xIuZig==",
+      "path": "microsoft.extensions.ai.abstractions/10.8.3",
+      "hashPath": "microsoft.extensions.ai.abstractions.10.8.3.nupkg.sha512"
     },
     "Microsoft.Extensions.AI.OpenAI/10.5.0": {
       "type": "package",
@@ -1151,6 +1185,27 @@
       "sha512": "sha512-sqvVbsFjkQir7QuxpZHzp4lQ/ZXsPgbsYHfruPJnepie2yuJtqcPVty8d9MdCxq5XgCMZlvH3YzUuSihg1RQCA==",
       "path": "microsoft.semantickernel.core/1.76.0",
       "hashPath": "microsoft.semantickernel.core.1.76.0.nupkg.sha512"
+    },
+    "ModelContextProtocol/2.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-X/KDNZDP9Zgs7YXXxxpKiDMWWPXYrs764lVgc6vEM4pCg87bYz4VaceeiKW91XDTGgUvIbmRYXgWqyNpV32xRg==",
+      "path": "modelcontextprotocol/2.0.0",
+      "hashPath": "modelcontextprotocol.2.0.0.nupkg.sha512"
+    },
+    "ModelContextProtocol.AspNetCore/2.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-dXrB7sBpQjUQU0UcdyFPJbOTFw7yaceD+OgAZVAeBveRzbiBlg89jEygAtcgOwd/L+O+YpM98zfwaXz067NFDQ==",
+      "path": "modelcontextprotocol.aspnetcore/2.0.0",
+      "hashPath": "modelcontextprotocol.aspnetcore.2.0.0.nupkg.sha512"
+    },
+    "ModelContextProtocol.Core/2.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-piFR0HtA/2Oc1tgk96EE5Tye6qA2sg3WGRAXBhUqo/BWikdEYEs2UuqtmwLrQZJUge1nUOPgGHYsb15VIBK8iw==",
+      "path": "modelcontextprotocol.core/2.0.0",
+      "hashPath": "modelcontextprotocol.core.2.0.0.nupkg.sha512"
     },
     "Newtonsoft.Json/13.0.3": {
       "type": "package",

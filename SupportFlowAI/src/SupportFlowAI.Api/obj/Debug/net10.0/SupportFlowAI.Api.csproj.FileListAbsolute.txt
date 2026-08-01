@@ -159,3 +159,6 @@ D:\Dados HD\FIAP\Disciplinas\Inteligência Artificial com .NET\projeto\SupportFl
 D:\Dados HD\FIAP\Disciplinas\Inteligência Artificial com .NET\projeto\SupportFlowAI\src\SupportFlowAI.Api\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.CognitiveServices.Speech.extension.codec.dll
 D:\Dados HD\FIAP\Disciplinas\Inteligência Artificial com .NET\projeto\SupportFlowAI\src\SupportFlowAI.Api\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.CognitiveServices.Speech.extension.kws.dll
 D:\Dados HD\FIAP\Disciplinas\Inteligência Artificial com .NET\projeto\SupportFlowAI\src\SupportFlowAI.Api\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.CognitiveServices.Speech.extension.kws.ort.dll
+D:\Dados HD\FIAP\Disciplinas\Inteligência Artificial com .NET\projeto\SupportFlowAI\src\SupportFlowAI.Api\bin\Debug\net10.0\ModelContextProtocol.dll
+D:\Dados HD\FIAP\Disciplinas\Inteligência Artificial com .NET\projeto\SupportFlowAI\src\SupportFlowAI.Api\bin\Debug\net10.0\ModelContextProtocol.AspNetCore.dll
+D:\Dados HD\FIAP\Disciplinas\Inteligência Artificial com .NET\projeto\SupportFlowAI\src\SupportFlowAI.Api\bin\Debug\net10.0\ModelContextProtocol.Core.dll

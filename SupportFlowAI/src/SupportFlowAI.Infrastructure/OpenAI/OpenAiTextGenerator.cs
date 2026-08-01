@@ -100,7 +100,7 @@ public sealed class OpenAiTextGenerator : IAiTextGenerator
         [property: JsonPropertyName("model")] string Model,
         [property: JsonPropertyName("instructions")] string? Instructions,
         [property: JsonPropertyName("input")] string Input,
-        [property: JsonPropertyName("temperature")] double Temperature,
+        [property: JsonPropertyName("temperature")] double? Temperature,
         [property: JsonPropertyName("max_output_tokens")] int MaxOutputTokens,
         [property: JsonPropertyName("top_p")] double? TopP
     );

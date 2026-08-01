@@ -93,8 +93,8 @@ public sealed class AnalyzeMultimodalInputUseCase
             new FoundryAiCompletionRequest(
                 Input: prompt,
                 Instructions: instructions,
-                Temperature: 0.2,
-                MaxOutputTokens: 700
+                Temperature: null,
+                MaxOutputTokens: 10000
             ),
             cancellationToken
         );

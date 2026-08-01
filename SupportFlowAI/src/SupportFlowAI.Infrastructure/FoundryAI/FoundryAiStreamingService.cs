@@ -64,7 +64,7 @@ public sealed class FoundryAiStreamingService : IFoundryAiStreamingService
             Model: _options.Model,
             Input: input,
             Instructions: instructions,
-            Temperature: temperature ?? _options.DefaultTemperature,
+            Temperature: _options.SupportsTemperature ? temperature ?? _options.DefaultTemperature : null,
             MaxOutputTokens: finalMaxOutputTokens,
             Stream: true
         );
@@ -214,7 +214,7 @@ public sealed class FoundryAiStreamingService : IFoundryAiStreamingService
         [property: JsonPropertyName("model")] string Model,
         [property: JsonPropertyName("input")] string Input,
         [property: JsonPropertyName("instructions")] string? Instructions,
-        [property: JsonPropertyName("temperature")] double Temperature,
+        [property: JsonPropertyName("temperature")] double? Temperature,
         [property: JsonPropertyName("max_output_tokens")] int MaxOutputTokens,
         [property: JsonPropertyName("stream")] bool Stream
     );

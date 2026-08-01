@@ -42,8 +42,8 @@ public sealed class ExplainLlmConceptUseCase
             new AiTextGenerationRequest(
                 Prompt: prompt,
                 SystemPrompt: systemPrompt,
-                Temperature: 0.2,
-                MaxOutputTokens: 600
+                Temperature: null,
+                MaxOutputTokens: 10000
             ),
             cancellationToken
         );

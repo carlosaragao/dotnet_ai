@@ -59,8 +59,8 @@ public sealed class GenerateLocalTicketAnswerUseCase
                 Prompt: prompt,
                 SystemPrompt: systemPrompt,
                 Model: null,
-                Temperature: 0.2,
-                MaxOutputTokens: 400
+                Temperature: null,
+                MaxOutputTokens: 10000
             ),
             cancellationToken
         );

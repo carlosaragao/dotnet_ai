@@ -44,8 +44,8 @@ public sealed class AiTicketKernelPlugin
                 {ticket.Priority}
                 """,
                 Instructions: "Você é um analista de suporte corporativo. Seja objetivo e profissional.",
-                Temperature: 0.2,
-                MaxOutputTokens: 300
+                Temperature: null,
+                MaxOutputTokens: 10000
             ),
             cancellationToken
         );
@@ -86,8 +86,8 @@ public sealed class AiTicketKernelPlugin
                 Não invente informações.
                 Indique o próximo passo de forma clara.
                 """,
-                Temperature: 0.2,
-                MaxOutputTokens: 400
+                Temperature: null,
+                MaxOutputTokens: 10000
             ),
             cancellationToken
         );
@@ -127,8 +127,8 @@ public sealed class AiTicketKernelPlugin
                 - ação imediata;
                 - risco se não for tratado.
                 """,
-                Temperature: 0.2,
-                MaxOutputTokens: 350
+                Temperature: null,
+                MaxOutputTokens: 10000
             ),
             cancellationToken
         );

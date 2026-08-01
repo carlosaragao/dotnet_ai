@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SupportFlowAI.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+910943e15f1abfc0336b5a152116924c49849639")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+16a1f47f7f61b0c3934d52ad2734a29565f6e3ba")]
 [assembly: System.Reflection.AssemblyProductAttribute("SupportFlowAI.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SupportFlowAI.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

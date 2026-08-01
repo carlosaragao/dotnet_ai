@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/src/">
+    <Project Path="src/SupportFlowAI.Agent/SupportFlowAI.Agent.csproj" />
     <Project Path="src/SupportFlowAI.Api/SupportFlowAI.Api.csproj" />
     <Project Path="src/SupportFlowAI.Application/SupportFlowAI.Application.csproj" />
     <Project Path="src/SupportFlowAI.Domain/SupportFlowAI.Domain.csproj" />
